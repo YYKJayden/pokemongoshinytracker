@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T07:44:20.770Z",
+  "generatedAt": "2026-12-13T13:33:45.512Z",
   "source": "LeekDuck",
-  "eventCount": 26,
+  "eventCount": 28,
   "shinyAvailableIds": [
     0,
     1,
@@ -68,6 +68,7 @@
     118,
     120,
     121,
+    122,
     123,
     125,
     126,
@@ -93,6 +94,7 @@
     166,
     172,
     173,
+    174,
     175,
     176,
     179,
@@ -101,6 +103,7 @@
     184,
     187,
     188,
+    190,
     191,
     194,
     196,
@@ -131,12 +134,14 @@
     249,
     250,
     257,
+    258,
     260,
     263,
     265,
     273,
     278,
     280,
+    282,
     285,
     290,
     298,
@@ -149,12 +154,15 @@
     308,
     309,
     310,
+    311,
+    312,
     315,
     318,
     319,
     320,
     322,
     323,
+    326,
     328,
     330,
     331,
@@ -201,8 +209,10 @@
     428,
     433,
     436,
+    438,
     439,
     440,
+    441,
     443,
     444,
     445,
@@ -213,6 +223,7 @@
     459,
     460,
     462,
+    473,
     480,
     481,
     482,
@@ -278,6 +289,7 @@
     638,
     639,
     640,
+    641,
     642,
     643,
     644,
@@ -320,6 +332,7 @@
     717,
     722,
     725,
+    728,
     744,
     747,
     749,
@@ -413,1653 +426,6 @@
     1019
   ],
   "events": [
-    {
-      "id": "gigantamax-inteleon-max-battle-day-2026",
-      "name": "Gigantamax Inteleon Max Battle Day",
-      "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-      "start": "2026-12-05T09:00:00.000Z",
-      "end": "2026-12-05T09:00:00.000Z",
-      "listedStart": "2026-12-05T09:00:00.000Z",
-      "category": "Event",
-      "pokemon": [
-        {
-          "key": "gigantamax-inteleon__poke_capture_0818_000_mf_g_00000000_f_n",
-          "name": "Gigantamax Inteleon",
-          "speciesId": null,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/poke_capture_0818_000_mf_g_00000000_f_n.png",
-          "methods": [
-            {
-              "type": "max-battle"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Featured Pokémon",
-              "headings": [
-                "Featured Pokémon"
-              ],
-              "method": {
-                "type": "max-battle"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "gigantamax-inteleon__818",
-          "name": "Gigantamax Inteleon",
-          "speciesId": 818,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm818.fGIGANTAMAX.s.icon.png",
-          "methods": [
-            {
-              "type": "max-battle"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "shiny-image"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Shiny",
-              "headings": [
-                "Shiny"
-              ],
-              "method": {
-                "type": "max-battle"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": true
-              }
-            }
-          ]
-        }
-      ],
-      "pokemonLegacy": {
-        "roster": [
-          818
-        ],
-        "wild": [],
-        "raid": [],
-        "maxBattle": [
-          818
-        ],
-        "egg": [],
-        "egg2km": [],
-        "egg5km": [],
-        "egg7km": [],
-        "egg10km": [],
-        "egg12km": [],
-        "research": [],
-        "shiny": [
-          818
-        ],
-        "shinyDebuts": [
-          818
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "id": "tropical-paradise-2026",
-      "name": "Tropical Paradise",
-      "url": "https://leekduck.com/events/tropical-paradise-2026/",
-      "start": "2026-12-07T12:00:00.000Z",
-      "end": "2026-12-07T12:00:00.000Z",
-      "listedStart": "2026-12-07T12:00:00.000Z",
-      "category": "Event",
-      "pokemon": [
-        {
-          "key": "alolan-diglett__50",
-          "name": "Alolan Diglett",
-          "speciesId": 50,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_050_61.png",
-          "methods": [
-            {
-              "type": "raid",
-              "tier": 1
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Raids > One-Star Raids",
-              "headings": [
-                "Raids",
-                "One-Star Raids"
-              ],
-              "method": {
-                "type": "raid",
-                "tier": 1
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "alolan-exeggutor__103",
-          "name": "Alolan Exeggutor",
-          "speciesId": 103,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_103_61.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns > December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time",
-              "headings": [
-                "Spawns",
-                "December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "bounsweet__761",
-          "name": "Bounsweet",
-          "speciesId": 761,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm761.icon.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "breloom__286",
-          "name": "Breloom",
-          "speciesId": 286,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_286_00.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "cherubi__420",
-          "name": "Cherubi",
-          "speciesId": 420,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm420.icon.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns > December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time",
-              "headings": [
-                "Spawns",
-                "December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "cloyster__91",
-          "name": "Cloyster",
-          "speciesId": 91,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_091_00.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "frillish-female__592",
-          "name": "Frillish (Female)",
-          "speciesId": 592,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm592.fFEMALE.icon.png",
-          "methods": [
-            {
-              "type": "raid",
-              "tier": 1
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Raids > One-Star Raids",
-              "headings": [
-                "Raids",
-                "One-Star Raids"
-              ],
-              "method": {
-                "type": "raid",
-                "tier": 1
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "frillish-male__592",
-          "name": "Frillish (Male)",
-          "speciesId": 592,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm592.icon.png",
-          "methods": [
-            {
-              "type": "raid",
-              "tier": 1
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Raids > One-Star Raids",
-              "headings": [
-                "Raids",
-                "One-Star Raids"
-              ],
-              "method": {
-                "type": "raid",
-                "tier": 1
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "hoppip__187",
-          "name": "Hoppip",
-          "speciesId": 187,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_187_00.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns > December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time",
-              "headings": [
-                "Spawns",
-                "December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "litten__725",
-          "name": "Litten",
-          "speciesId": 725,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm725.icon.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns",
-              "headings": [
-                "Spawns"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "lotad__270",
-          "name": "Lotad",
-          "speciesId": 270,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_270_00.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns > December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time",
-              "headings": [
-                "Spawns",
-                "December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "ludicolo__272",
-          "name": "Ludicolo",
-          "speciesId": 272,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_272_00.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "mega-slowbro__80",
-          "name": "Mega Slowbro",
-          "speciesId": 80,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_080_51.png",
-          "methods": [
-            {
-              "type": "mention"
-            },
-            {
-              "type": "raid",
-              "tier": "mega"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Mega Slowbro: Super Max Level",
-              "headings": [
-                "Mega Slowbro: Super Max Level"
-              ],
-              "method": {
-                "type": "mention"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            },
-            {
-              "kind": "list",
-              "section": "Raids > Mega Raids",
-              "headings": [
-                "Raids",
-                "Mega Raids"
-              ],
-              "method": {
-                "type": "raid",
-                "tier": "mega"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "popplio__728",
-          "name": "Popplio",
-          "speciesId": 728,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns",
-              "headings": [
-                "Spawns"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "psyduck__54",
-          "name": "Psyduck",
-          "speciesId": 54,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_054_00.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "pyukumuku__771",
-          "name": "Pyukumuku",
-          "speciesId": 771,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm771.icon.png",
-          "methods": [
-            {
-              "type": "debut"
-            },
-            {
-              "type": "raid",
-              "tier": 3
-            },
-            {
-              "type": "shiny-list"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "shiny-image",
-              "shiny-section"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Pokémon Debut",
-              "headings": [
-                "Pokémon Debut"
-              ],
-              "method": {
-                "type": "debut"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            },
-            {
-              "kind": "list",
-              "section": "Raids > Three-Star Raids",
-              "headings": [
-                "Raids",
-                "Three-Star Raids"
-              ],
-              "method": {
-                "type": "raid",
-                "tier": 3
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            },
-            {
-              "kind": "list",
-              "section": "Shiny",
-              "headings": [
-                "Shiny"
-              ],
-              "method": {
-                "type": "shiny-list"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": true
-              }
-            }
-          ]
-        },
-        {
-          "key": "rowlet__722",
-          "name": "Rowlet",
-          "speciesId": 722,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm722.icon.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns",
-              "headings": [
-                "Spawns"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "sandygast__769",
-          "name": "Sandygast",
-          "speciesId": 769,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm769.icon.png",
-          "methods": [
-            {
-              "type": "wild"
-            },
-            {
-              "type": "raid",
-              "tier": 1
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns",
-              "headings": [
-                "Spawns"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            },
-            {
-              "kind": "list",
-              "section": "Raids > One-Star Raids",
-              "headings": [
-                "Raids",
-                "One-Star Raids"
-              ],
-              "method": {
-                "type": "raid",
-                "tier": 1
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "shellder__90",
-          "name": "Shellder",
-          "speciesId": 90,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_090_00.png",
-          "methods": [
-            {
-              "type": "wild"
-            },
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns",
-              "headings": [
-                "Spawns"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            },
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            },
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "shroomish__285",
-          "name": "Shroomish",
-          "speciesId": 285,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_285_00.png",
-          "methods": [
-            {
-              "type": "wild"
-            },
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns > December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time",
-              "headings": [
-                "Spawns",
-                "December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            },
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "slakoth__287",
-          "name": "Slakoth",
-          "speciesId": 287,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_287_00.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns",
-              "headings": [
-                "Spawns"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "slowbro__80",
-          "name": "Slowbro",
-          "speciesId": 80,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_080_00.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "slowbro-mega-energy__80",
-          "name": "Slowbro Mega Energy",
-          "speciesId": 80,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_080_00.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "slowpoke__79",
-          "name": "Slowpoke",
-          "speciesId": 79,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_079_00.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns",
-              "headings": [
-                "Spawns"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "snorlax__143",
-          "name": "Snorlax",
-          "speciesId": 143,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_143_00.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns",
-              "headings": [
-                "Spawns"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "starmie__121",
-          "name": "Starmie",
-          "speciesId": 121,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_121_00.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "staryu__120",
-          "name": "Staryu",
-          "speciesId": 120,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_120_00.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "tangela__114",
-          "name": "Tangela",
-          "speciesId": 114,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_114_00.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "tentacool__72",
-          "name": "Tentacool",
-          "speciesId": 72,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_072_00.png",
-          "methods": [
-            {
-              "type": "field-research"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "reward",
-              "section": "Field Research Task Rewards",
-              "headings": [
-                "Field Research Task Rewards"
-              ],
-              "method": {
-                "type": "field-research"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "wingull__278",
-          "name": "Wingull",
-          "speciesId": 278,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_278_00.png",
-          "methods": [
-            {
-              "type": "wild"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Spawns",
-              "headings": [
-                "Spawns"
-              ],
-              "method": {
-                "type": "wild"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        }
-      ],
-      "pokemonLegacy": {
-        "roster": [
-          50,
-          103,
-          761,
-          286,
-          420,
-          91,
-          592,
-          187,
-          725,
-          270,
-          272,
-          80,
-          728,
-          54,
-          771,
-          722,
-          769,
-          90,
-          285,
-          287,
-          79,
-          143,
-          121,
-          120,
-          114,
-          72,
-          278
-        ],
-        "wild": [
-          103,
-          420,
-          187,
-          725,
-          270,
-          728,
-          722,
-          769,
-          90,
-          285,
-          287,
-          79,
-          143,
-          278
-        ],
-        "raid": [
-          50,
-          592,
-          80,
-          771,
-          769
-        ],
-        "maxBattle": [],
-        "egg": [],
-        "egg2km": [],
-        "egg5km": [],
-        "egg7km": [],
-        "egg10km": [],
-        "egg12km": [],
-        "research": [
-          761,
-          286,
-          91,
-          272,
-          54,
-          90,
-          285,
-          80,
-          121,
-          120,
-          114,
-          72
-        ],
-        "shiny": [
-          761,
-          54,
-          771,
-          90,
-          285,
-          80,
-          120,
-          114,
-          72
-        ],
-        "shinyDebuts": [
-          761,
-          54,
-          771,
-          90,
-          285,
-          80,
-          120,
-          114,
-          72
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "id": "max-mondays-2026-12-07",
-      "name": "Dynamax Deino during Max Monday",
-      "url": "https://leekduck.com/events/max-mondays-2026-12-07/",
-      "start": "2026-12-07T13:00:00.000Z",
-      "end": "2026-12-07T13:00:00.000Z",
-      "listedStart": "2026-12-07T13:00:00.000Z",
-      "category": "Event",
-      "pokemon": [
-        {
-          "key": "deino__633",
-          "name": "Deino",
-          "speciesId": 633,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_633_00.png",
-          "methods": [
-            {
-              "type": "max-battle"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Event description",
-              "headings": [],
-              "method": {
-                "type": "max-battle"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            }
-          ]
-        }
-      ],
-      "pokemonLegacy": {
-        "roster": [
-          633
-        ],
-        "wild": [],
-        "raid": [],
-        "maxBattle": [
-          633
-        ],
-        "egg": [],
-        "egg2km": [],
-        "egg5km": [],
-        "egg7km": [],
-        "egg10km": [],
-        "egg12km": [],
-        "research": [],
-        "shiny": [
-          633
-        ],
-        "shinyDebuts": [
-          633
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "id": "mega-slowbro-in-mega-raids-december-2026",
-      "name": "Mega Slowbro in Mega Raids",
-      "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-      "start": "2026-12-08T14:00:00.000Z",
-      "end": "2026-12-08T14:00:00.000Z",
-      "listedStart": "2026-12-08T14:00:00.000Z",
-      "category": "Event",
-      "pokemon": [
-        {
-          "key": "mega-slowbro__80",
-          "name": "Mega Slowbro",
-          "speciesId": 80,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_51.png",
-          "methods": [
-            {
-              "type": "raid",
-              "tier": null
-            },
-            {
-              "type": "shiny-list"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon",
-              "shiny-image",
-              "shiny-section"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Raids",
-              "headings": [
-                "Raids"
-              ],
-              "method": {
-                "type": "raid",
-                "tier": null
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            },
-            {
-              "kind": "list",
-              "section": "Shiny",
-              "headings": [
-                "Shiny"
-              ],
-              "method": {
-                "type": "shiny-list"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": true
-              }
-            }
-          ]
-        },
-        {
-          "key": "slowbro__80",
-          "name": "Slowbro",
-          "speciesId": 80,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_00_shiny.png",
-          "methods": [
-            {
-              "type": "shiny-list"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "shiny-image",
-              "shiny-section"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Shiny",
-              "headings": [
-                "Shiny"
-              ],
-              "method": {
-                "type": "shiny-list"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": true
-              }
-            }
-          ]
-        }
-      ],
-      "pokemonLegacy": {
-        "roster": [
-          80
-        ],
-        "wild": [],
-        "raid": [
-          80
-        ],
-        "maxBattle": [],
-        "egg": [],
-        "egg2km": [],
-        "egg5km": [],
-        "egg7km": [],
-        "egg10km": [],
-        "egg12km": [],
-        "research": [],
-        "shiny": [
-          80
-        ],
-        "shinyDebuts": [
-          80
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "id": "regidrago-in-5-star-raid-battles-december-2026",
-      "name": "Regidrago in 5-star Raid Battles",
-      "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-      "start": "2026-12-08T14:00:00.000Z",
-      "end": "2026-12-08T14:00:00.000Z",
-      "listedStart": "2026-12-08T14:00:00.000Z",
-      "category": "Event",
-      "pokemon": [
-        {
-          "key": "regidrago__895",
-          "name": "Regidrago",
-          "speciesId": 895,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-          "methods": [
-            {
-              "type": "raid",
-              "tier": null
-            },
-            {
-              "type": "shiny-list"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon",
-              "shiny-image",
-              "shiny-section"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Raids",
-              "headings": [
-                "Raids"
-              ],
-              "method": {
-                "type": "raid",
-                "tier": null
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": true,
-                "shinyImage": false
-              }
-            },
-            {
-              "kind": "list",
-              "section": "Shiny",
-              "headings": [
-                "Shiny"
-              ],
-              "method": {
-                "type": "shiny-list"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": true
-              }
-            }
-          ]
-        }
-      ],
-      "pokemonLegacy": {
-        "roster": [
-          895
-        ],
-        "wild": [],
-        "raid": [
-          895
-        ],
-        "maxBattle": [],
-        "egg": [],
-        "egg2km": [],
-        "egg5km": [],
-        "egg7km": [],
-        "egg10km": [],
-        "egg12km": [],
-        "research": [],
-        "shiny": [
-          895
-        ],
-        "shinyDebuts": [
-          895
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "id": "raidhour20261209",
-      "name": "Unannounced Raid Hour",
-      "url": "https://leekduck.com/events/raidhour20261209/",
-      "start": "2026-12-09T11:00:00.000Z",
-      "end": "2026-12-09T11:00:00.000Z",
-      "listedStart": "2026-12-09T11:00:00.000Z",
-      "category": "Event",
-      "pokemon": [],
-      "pokemonLegacy": {
-        "roster": [],
-        "wild": [],
-        "raid": [],
-        "maxBattle": [],
-        "egg": [],
-        "egg2km": [],
-        "egg5km": [],
-        "egg7km": [],
-        "egg10km": [],
-        "egg12km": [],
-        "research": [],
-        "shiny": [],
-        "shinyDebuts": []
-      },
-      "warnings": []
-    },
     {
       "id": "pokemonspotlighthour2026-12-10",
       "name": "Starly Spotlight Hour",
@@ -2202,6 +568,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -2225,6 +594,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -2509,6 +923,12 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
+              "type": "special-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -2536,6 +956,66 @@
               "shinyConfirmed": true,
               "evidence": {
                 "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "page-reward",
+              "section": "December Community Day 2026",
+              "headings": [
+                "December Community Day 2026"
+              ],
+              "method": {
+                "type": "special-research"
+              },
+              "shinyConfirmed": false,
+              "evidence": {
+                "localShinyIcon": false,
                 "shinyImage": false
               }
             },
@@ -2690,6 +1170,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -2713,6 +1196,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -2871,6 +1399,12 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
+              "type": "special-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -2898,6 +1432,66 @@
               "shinyConfirmed": true,
               "evidence": {
                 "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "page-reward",
+              "section": "December Community Day 2026",
+              "headings": [
+                "December Community Day 2026"
+              ],
+              "method": {
+                "type": "special-research"
+              },
+              "shinyConfirmed": false,
+              "evidence": {
+                "localShinyIcon": false,
                 "shinyImage": false
               }
             },
@@ -2944,6 +1538,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -2967,6 +1564,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -3197,6 +1839,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -3220,6 +1865,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -3270,6 +1960,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -3293,6 +1986,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -3485,6 +2223,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -3523,6 +2264,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -3573,6 +2359,12 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
+              "type": "special-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -3600,6 +2392,66 @@
               "shinyConfirmed": true,
               "evidence": {
                 "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "page-reward",
+              "section": "December Community Day 2026",
+              "headings": [
+                "December Community Day 2026"
+              ],
+              "method": {
+                "type": "special-research"
+              },
+              "shinyConfirmed": false,
+              "evidence": {
+                "localShinyIcon": false,
                 "shinyImage": false
               }
             },
@@ -3808,6 +2660,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -3831,6 +2686,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -3881,6 +2781,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -3904,6 +2807,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -4062,6 +3010,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -4085,6 +3036,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -4243,6 +3239,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -4266,6 +3265,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -4370,6 +3414,9 @@
               "type": "wild"
             },
             {
+              "type": "field-research"
+            },
+            {
               "type": "shiny-list"
             },
             {
@@ -4393,6 +3440,51 @@
               ],
               "method": {
                 "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Tasks",
+              "headings": [
+                "Field Research Tasks"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -4549,7 +3641,21 @@
         "egg7km": [],
         "egg10km": [],
         "egg12km": [],
-        "research": [],
+        "research": [
+          37,
+          633,
+          996,
+          443,
+          810,
+          915,
+          827,
+          624,
+          393,
+          813,
+          816,
+          957,
+          570
+        ],
         "shiny": [
           38,
           37,
@@ -4677,6 +3783,9 @@
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
           "methods": [
             {
+              "type": "wild"
+            },
+            {
               "type": "raid",
               "tier": 1
             }
@@ -4688,6 +3797,21 @@
             ]
           },
           "mentions": [
+            {
+              "kind": "list",
+              "section": "Wild Encounters",
+              "headings": [
+                "Wild Encounters"
+              ],
+              "method": {
+                "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
             {
               "kind": "list",
               "section": "Raids > One-Star Raids",
@@ -4769,6 +3893,108 @@
               "method": {
                 "type": "raid",
                 "tier": 5
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "cottonee__546",
+          "name": "Cottonee",
+          "speciesId": 546,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_546_00.png",
+          "methods": [
+            {
+              "type": "wild"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Wild Encounters",
+              "headings": [
+                "Wild Encounters"
+              ],
+              "method": {
+                "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "flamigo__973",
+          "name": "Flamigo",
+          "speciesId": 973,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
+          "methods": [
+            {
+              "type": "wild"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Wild Encounters",
+              "headings": [
+                "Wild Encounters"
+              ],
+              "method": {
+                "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "flygon__330",
+          "name": "Flygon",
+          "speciesId": 330,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_330_00.png",
+          "methods": [
+            {
+              "type": "wild"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Wild Encounters",
+              "headings": [
+                "Wild Encounters"
+              ],
+              "method": {
+                "type": "wild"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -4891,6 +4117,40 @@
           "name": "Grookey",
           "speciesId": 810,
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
+          "methods": [
+            {
+              "type": "wild"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Wild Encounters",
+              "headings": [
+                "Wild Encounters"
+              ],
+              "method": {
+                "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "grumpig__326",
+          "name": "Grumpig",
+          "speciesId": 326,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_326_00.png",
           "methods": [
             {
               "type": "wild"
@@ -5059,6 +4319,74 @@
               "method": {
                 "type": "raid",
                 "tier": 1
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "mudkip__258",
+          "name": "Mudkip",
+          "speciesId": 258,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_258_00.png",
+          "methods": [
+            {
+              "type": "wild"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Wild Encounters",
+              "headings": [
+                "Wild Encounters"
+              ],
+              "method": {
+                "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "porygon__137",
+          "name": "Porygon",
+          "speciesId": 137,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_137_00.png",
+          "methods": [
+            {
+              "type": "wild"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Wild Encounters",
+              "headings": [
+                "Wild Encounters"
+              ],
+              "method": {
+                "type": "wild"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -5323,6 +4651,40 @@
               }
             }
           ]
+        },
+        {
+          "key": "wimpod__767",
+          "name": "Wimpod",
+          "speciesId": 767,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+          "methods": [
+            {
+              "type": "wild"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Wild Encounters",
+              "headings": [
+                "Wild Encounters"
+              ],
+              "method": {
+                "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
         }
       ],
       "pokemonLegacy": {
@@ -5331,28 +4693,43 @@
           371,
           4,
           638,
+          546,
+          973,
+          330,
           996,
           445,
           443,
           810,
+          326,
           485,
           380,
           381,
           725,
+          258,
+          137,
           26,
           895,
           894,
           812,
           396,
           639,
-          640
+          640,
+          767
         ],
         "wild": [
           359,
+          371,
           4,
+          546,
+          973,
+          330,
           443,
           810,
-          396
+          326,
+          258,
+          137,
+          396,
+          767
         ],
         "raid": [
           371,
@@ -5383,42 +4760,56 @@
           371,
           4,
           638,
+          546,
+          973,
+          330,
           996,
           445,
           443,
           810,
+          326,
           485,
           380,
           381,
           725,
+          258,
+          137,
           26,
           895,
           894,
           812,
           396,
           639,
-          640
+          640,
+          767
         ],
         "shinyDebuts": [
           359,
           371,
           4,
           638,
+          546,
+          973,
+          330,
           996,
           445,
           443,
           810,
+          326,
           485,
           380,
           381,
           725,
+          258,
+          137,
           26,
           895,
           894,
           812,
           396,
           639,
-          640
+          640,
+          767
         ]
       },
       "warnings": []
@@ -6208,7 +5599,7 @@
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
           "methods": [
             {
-              "type": "mention"
+              "type": "debut"
             }
           ],
           "shiny": {
@@ -6218,76 +5609,12 @@
           "mentions": [
             {
               "kind": "list",
-              "section": "Minior Cores",
+              "section": "Pokémon Debut",
               "headings": [
-                "Minior Cores"
+                "Pokémon Debut"
               ],
               "method": {
-                "type": "mention"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "minior-green-core__poke_capture_0774_010_uk_n_00000000_f_n",
-          "name": "Minior (Green Core)",
-          "speciesId": null,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_010_uk_n_00000000_f_n.png",
-          "methods": [
-            {
-              "type": "mention"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Minior Cores",
-              "headings": [
-                "Minior Cores"
-              ],
-              "method": {
-                "type": "mention"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "minior-indigo-core__poke_capture_0774_012_uk_n_00000000_f_n",
-          "name": "Minior (Indigo Core)",
-          "speciesId": null,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_012_uk_n_00000000_f_n.png",
-          "methods": [
-            {
-              "type": "mention"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Minior Cores",
-              "headings": [
-                "Minior Cores"
-              ],
-              "method": {
-                "type": "mention"
+                "type": "debut"
               },
               "shinyConfirmed": false,
               "evidence": {
@@ -6330,45 +5657,13 @@
           ]
         },
         {
-          "key": "minior-orange-core__poke_capture_0774_008_uk_n_00000000_f_n",
-          "name": "Minior (Orange Core)",
-          "speciesId": null,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_008_uk_n_00000000_f_n.png",
-          "methods": [
-            {
-              "type": "mention"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Minior Cores",
-              "headings": [
-                "Minior Cores"
-              ],
-              "method": {
-                "type": "mention"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
           "key": "minior-red-core__poke_capture_0774_007_uk_n_00000000_f_n",
           "name": "Minior (Red Core)",
           "speciesId": null,
           "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
           "methods": [
             {
-              "type": "mention"
+              "type": "debut"
             }
           ],
           "shiny": {
@@ -6378,76 +5673,12 @@
           "mentions": [
             {
               "kind": "list",
-              "section": "Minior Cores",
+              "section": "Pokémon Debut",
               "headings": [
-                "Minior Cores"
+                "Pokémon Debut"
               ],
               "method": {
-                "type": "mention"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "minior-violet-core__poke_capture_0774_013_uk_n_00000000_f_n",
-          "name": "Minior (Violet Core)",
-          "speciesId": null,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_013_uk_n_00000000_f_n.png",
-          "methods": [
-            {
-              "type": "mention"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Minior Cores",
-              "headings": [
-                "Minior Cores"
-              ],
-              "method": {
-                "type": "mention"
-              },
-              "shinyConfirmed": false,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": false
-              }
-            }
-          ]
-        },
-        {
-          "key": "minior-yellow-core__poke_capture_0774_009_uk_n_00000000_f_n",
-          "name": "Minior (Yellow Core)",
-          "speciesId": null,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_009_uk_n_00000000_f_n.png",
-          "methods": [
-            {
-              "type": "mention"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Minior Cores",
-              "headings": [
-                "Minior Cores"
-              ],
-              "method": {
-                "type": "mention"
+                "type": "debut"
               },
               "shinyConfirmed": false,
               "evidence": {
@@ -6852,12 +6083,507 @@
       "warnings": []
     },
     {
+      "id": "ho-oh-in-5-star-raid-battles-december-2026",
+      "name": "Ho-Oh in 5-star Raid Battles",
+      "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+      "start": "2026-12-22T14:00:00.000Z",
+      "end": "2026-12-22T14:00:00.000Z",
+      "listedStart": "2026-12-22T14:00:00.000Z",
+      "category": "Event",
+      "pokemon": [
+        {
+          "key": "ho-oh__250",
+          "name": "Ho-Oh",
+          "speciesId": 250,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
+          "methods": [
+            {
+              "type": "raid",
+              "tier": null
+            },
+            {
+              "type": "shiny-list"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon",
+              "shiny-image",
+              "shiny-section"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Raids",
+              "headings": [
+                "Raids"
+              ],
+              "method": {
+                "type": "raid",
+                "tier": null
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
+              "method": {
+                "type": "shiny-list"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": true
+              }
+            }
+          ]
+        }
+      ],
+      "pokemonLegacy": {
+        "roster": [
+          250
+        ],
+        "wild": [],
+        "raid": [
+          250
+        ],
+        "maxBattle": [],
+        "egg": [],
+        "egg2km": [],
+        "egg5km": [],
+        "egg7km": [],
+        "egg10km": [],
+        "egg12km": [],
+        "research": [],
+        "shiny": [
+          250
+        ],
+        "shinyDebuts": [
+          250
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "id": "mega-skarmory-in-mega-raids-december-2026",
+      "name": "Mega Skarmory in Mega Raids",
+      "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+      "start": "2026-12-22T14:00:00.000Z",
+      "end": "2026-12-22T14:00:00.000Z",
+      "listedStart": "2026-12-22T14:00:00.000Z",
+      "category": "Event",
+      "pokemon": [
+        {
+          "key": "mega-skarmory__Mega Skarmory",
+          "name": "Mega Skarmory",
+          "speciesId": null,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega Skarmory.png",
+          "methods": [
+            {
+              "type": "raid",
+              "tier": null
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Raids",
+              "headings": [
+                "Raids"
+              ],
+              "method": {
+                "type": "raid",
+                "tier": null
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "mega-skarmory__Shiny Mega Skarmory",
+          "name": "Mega Skarmory",
+          "speciesId": null,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny Mega Skarmory.png",
+          "methods": [
+            {
+              "type": "shiny-list"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "shiny-image",
+              "shiny-section"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
+              "method": {
+                "type": "shiny-list"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": true
+              }
+            }
+          ]
+        },
+        {
+          "key": "skarmory__227",
+          "name": "Skarmory",
+          "speciesId": 227,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_227_00_shiny.png",
+          "methods": [
+            {
+              "type": "shiny-list"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "shiny-image",
+              "shiny-section"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
+              "method": {
+                "type": "shiny-list"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": true
+              }
+            }
+          ]
+        }
+      ],
+      "pokemonLegacy": {
+        "roster": [
+          227
+        ],
+        "wild": [],
+        "raid": [],
+        "maxBattle": [],
+        "egg": [],
+        "egg2km": [],
+        "egg5km": [],
+        "egg7km": [],
+        "egg10km": [],
+        "egg12km": [],
+        "research": [],
+        "shiny": [
+          227
+        ],
+        "shinyDebuts": [
+          227
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "id": "raidhour20261223",
+      "name": "Lugia Raid Hour",
+      "url": "https://leekduck.com/events/raidhour20261223/",
+      "start": "2026-12-23T11:00:00.000Z",
+      "end": "2026-12-23T11:00:00.000Z",
+      "listedStart": "2026-12-23T11:00:00.000Z",
+      "category": "Event",
+      "pokemon": [
+        {
+          "key": "lugia__249",
+          "name": "Lugia",
+          "speciesId": 249,
+          "image": "",
+          "methods": [
+            {
+              "type": "raid",
+              "tier": 5
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": false,
+            "evidence": []
+          },
+          "mentions": [
+            {
+              "kind": "text-fallback",
+              "section": "Event description",
+              "headings": [],
+              "method": {
+                "type": "raid",
+                "tier": 5
+              },
+              "shinyConfirmed": false,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": false
+              }
+            }
+          ]
+        }
+      ],
+      "pokemonLegacy": {
+        "roster": [
+          249
+        ],
+        "wild": [],
+        "raid": [
+          249
+        ],
+        "maxBattle": [],
+        "egg": [],
+        "egg2km": [],
+        "egg5km": [],
+        "egg7km": [],
+        "egg10km": [],
+        "egg12km": [],
+        "research": [],
+        "shiny": [],
+        "shinyDebuts": []
+      },
+      "warnings": [
+        "Used text fallback for Lugia Raid Hour; LeekDuck page has no Pokémon card."
+      ]
+    },
+    {
+      "id": "pokemonspotlighthour2026-12-24",
+      "name": "Delibird Spotlight Hour",
+      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
+      "start": "2026-12-24T11:00:00.000Z",
+      "end": "2026-12-24T11:00:00.000Z",
+      "listedStart": "2026-12-24T11:00:00.000Z",
+      "category": "Event",
+      "pokemon": [
+        {
+          "key": "delibird__225",
+          "name": "Delibird",
+          "speciesId": 225,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
+          "methods": [
+            {
+              "type": "wild"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Spawns",
+              "headings": [
+                "Spawns"
+              ],
+              "method": {
+                "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        }
+      ],
+      "pokemonLegacy": {
+        "roster": [
+          225
+        ],
+        "wild": [
+          225
+        ],
+        "raid": [],
+        "maxBattle": [],
+        "egg": [],
+        "egg2km": [],
+        "egg5km": [],
+        "egg7km": [],
+        "egg10km": [],
+        "egg12km": [],
+        "research": [],
+        "shiny": [
+          225
+        ],
+        "shinyDebuts": [
+          225
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "id": "chingling-hatch-day-2026",
+      "name": "Chingling Hatch Day",
+      "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
+      "start": "2026-12-26T09:00:00.000Z",
+      "end": "2026-12-26T09:00:00.000Z",
+      "listedStart": "2026-12-26T09:00:00.000Z",
+      "category": "Event",
+      "pokemon": [
+        {
+          "key": "chimecho__358",
+          "name": "Chimecho",
+          "speciesId": 358,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_358_00_shiny.png",
+          "methods": [
+            {
+              "type": "shiny-list"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "shiny-image",
+              "shiny-section"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
+              "method": {
+                "type": "shiny-list"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": true
+              }
+            }
+          ]
+        },
+        {
+          "key": "chingling__433",
+          "name": "Chingling",
+          "speciesId": 433,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            },
+            {
+              "type": "shiny-list"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon",
+              "shiny-image",
+              "shiny-section"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Featured Pokémon",
+              "headings": [
+                "Featured Pokémon"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
+              "method": {
+                "type": "shiny-list"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": true
+              }
+            }
+          ]
+        }
+      ],
+      "pokemonLegacy": {
+        "roster": [
+          358,
+          433
+        ],
+        "wild": [],
+        "raid": [],
+        "maxBattle": [],
+        "egg": [
+          433
+        ],
+        "egg2km": [
+          433
+        ],
+        "egg5km": [],
+        "egg7km": [],
+        "egg10km": [],
+        "egg12km": [],
+        "research": [],
+        "shiny": [
+          358,
+          433
+        ],
+        "shinyDebuts": [
+          358,
+          433
+        ]
+      },
+      "warnings": []
+    },
+    {
       "id": "winter-holiday-2026",
       "name": "Winter Holiday 2026",
       "url": "https://leekduck.com/events/winter-holiday-2026/",
-      "start": "2026-12-22T02:00:00.000Z",
-      "end": "2026-12-22T02:00:00.000Z",
-      "listedStart": "2026-12-22T02:00:00.000Z",
+      "start": "2026-12-28T12:00:00.000Z",
+      "end": "2026-12-28T12:00:00.000Z",
+      "listedStart": "2026-12-28T12:00:00.000Z",
       "category": "Event",
       "pokemon": [
         {
@@ -7452,23 +7178,92 @@
       ]
     },
     {
-      "id": "ho-oh-in-5-star-raid-battles-december-2026",
-      "name": "Ho-Oh in 5-star Raid Battles",
-      "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-      "start": "2026-12-22T14:00:00.000Z",
-      "end": "2026-12-22T14:00:00.000Z",
-      "listedStart": "2026-12-22T14:00:00.000Z",
+      "id": "max-mondays-2026-12-28",
+      "name": "Dynamax Magikarp during Max Monday",
+      "url": "https://leekduck.com/events/max-mondays-2026-12-28/",
+      "start": "2026-12-28T13:00:00.000Z",
+      "end": "2026-12-28T13:00:00.000Z",
+      "listedStart": "2026-12-28T13:00:00.000Z",
       "category": "Event",
       "pokemon": [
         {
-          "key": "ho-oh__250",
-          "name": "Ho-Oh",
-          "speciesId": 250,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
+          "key": "magikarp__129",
+          "name": "Magikarp",
+          "speciesId": 129,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop_dmax/pokemon_icon_129_00.png",
           "methods": [
             {
-              "type": "raid",
-              "tier": null
+              "type": "max-battle"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Event description",
+              "headings": [],
+              "method": {
+                "type": "max-battle"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        }
+      ],
+      "pokemonLegacy": {
+        "roster": [
+          129
+        ],
+        "wild": [],
+        "raid": [],
+        "maxBattle": [
+          129
+        ],
+        "egg": [],
+        "egg2km": [],
+        "egg5km": [],
+        "egg7km": [],
+        "egg10km": [],
+        "egg12km": [],
+        "research": [],
+        "shiny": [
+          129
+        ],
+        "shinyDebuts": [
+          129
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "id": "new-years-2027",
+      "name": "New Year's 2027",
+      "url": "https://leekduck.com/events/new-years-2027/",
+      "start": "2026-12-29T02:00:00.000Z",
+      "end": "2026-12-29T02:00:00.000Z",
+      "listedStart": "2026-12-29T02:00:00.000Z",
+      "category": "Event",
+      "pokemon": [
+        {
+          "key": "abra__63",
+          "name": "Abra",
+          "speciesId": 63,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00.png",
+          "methods": [
+            {
+              "type": "timed-research"
+            },
+            {
+              "type": "field-research"
             },
             {
               "type": "shiny-list"
@@ -7485,13 +7280,28 @@
           "mentions": [
             {
               "kind": "list",
-              "section": "Raids",
+              "section": "Branching Timed Research > Throw Curveballs",
               "headings": [
-                "Raids"
+                "Branching Timed Research",
+                "Throw Curveballs"
               ],
               "method": {
-                "type": "raid",
-                "tier": null
+                "type": "timed-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Task Rewards",
+              "headings": [
+                "Field Research Task Rewards"
+              ],
+              "method": {
+                "type": "field-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -7515,51 +7325,89 @@
               }
             }
           ]
-        }
-      ],
-      "pokemonLegacy": {
-        "roster": [
-          250
-        ],
-        "wild": [],
-        "raid": [
-          250
-        ],
-        "maxBattle": [],
-        "egg": [],
-        "egg2km": [],
-        "egg5km": [],
-        "egg7km": [],
-        "egg10km": [],
-        "egg12km": [],
-        "research": [],
-        "shiny": [
-          250
-        ],
-        "shinyDebuts": [
-          250
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "id": "mega-skarmory-in-mega-raids-december-2026",
-      "name": "Mega Skarmory in Mega Raids",
-      "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-      "start": "2026-12-22T14:00:00.000Z",
-      "end": "2026-12-22T14:00:00.000Z",
-      "listedStart": "2026-12-22T14:00:00.000Z",
-      "category": "Event",
-      "pokemon": [
+        },
         {
-          "key": "mega-skarmory__Mega Skarmory",
-          "name": "Mega Skarmory",
-          "speciesId": null,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega Skarmory.png",
+          "key": "aipom__190",
+          "name": "Aipom",
+          "speciesId": 190,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00.png",
           "methods": [
             {
-              "type": "raid",
-              "tier": null
+              "type": "timed-research"
+            },
+            {
+              "type": "field-research"
+            },
+            {
+              "type": "shiny-list"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon",
+              "shiny-image",
+              "shiny-section"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Branching Timed Research > Spin PokéStops",
+              "headings": [
+                "Branching Timed Research",
+                "Spin PokéStops"
+              ],
+              "method": {
+                "type": "timed-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Task Rewards",
+              "headings": [
+                "Field Research Task Rewards"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
+              "method": {
+                "type": "shiny-list"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": true
+              }
+            }
+          ]
+        },
+        {
+          "key": "azurill__298",
+          "name": "Azurill",
+          "speciesId": 298,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_298_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
             }
           ],
           "shiny": {
@@ -7571,13 +7419,13 @@
           "mentions": [
             {
               "kind": "list",
-              "section": "Raids",
+              "section": "Eggs",
               "headings": [
-                "Raids"
+                "Eggs"
               ],
               "method": {
-                "type": "raid",
-                "tier": null
+                "type": "egg",
+                "distanceKm": 2
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -7588,11 +7436,592 @@
           ]
         },
         {
-          "key": "mega-skarmory__Shiny Mega Skarmory",
-          "name": "Mega Skarmory",
-          "speciesId": null,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny Mega Skarmory.png",
+          "key": "bonsly__438",
+          "name": "Bonsly",
+          "speciesId": 438,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_438_00.png",
           "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "budew__406",
+          "name": "Budew",
+          "speciesId": 406,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_406_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "chingling__433",
+          "name": "Chingling",
+          "speciesId": 433,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "cleffa__173",
+          "name": "Cleffa",
+          "speciesId": 173,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_173_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "elekid__239",
+          "name": "Elekid",
+          "speciesId": 239,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "galarian-mr-mime__122",
+          "name": "Galarian Mr. Mime",
+          "speciesId": 122,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_122_31.png",
+          "methods": [
+            {
+              "type": "timed-research"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Branching Timed Research > Throw Curveballs",
+              "headings": [
+                "Branching Timed Research",
+                "Throw Curveballs"
+              ],
+              "method": {
+                "type": "timed-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "gardevoir__282",
+          "name": "Gardevoir",
+          "speciesId": 282,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_282_00.png",
+          "methods": [
+            {
+              "type": "timed-research"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Branching Timed Research > Spin PokéStops",
+              "headings": [
+                "Branching Timed Research",
+                "Spin PokéStops"
+              ],
+              "method": {
+                "type": "timed-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "happiny__440",
+          "name": "Happiny",
+          "speciesId": 440,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_440_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "igglybuff__174",
+          "name": "Igglybuff",
+          "speciesId": 174,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_174_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "magby__240",
+          "name": "Magby",
+          "speciesId": 240,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "mamoswine__473",
+          "name": "Mamoswine",
+          "speciesId": 473,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_473_00.png",
+          "methods": [
+            {
+              "type": "timed-research"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Branching Timed Research > Use Berries to Catch Pokémon",
+              "headings": [
+                "Branching Timed Research",
+                "Use Berries to Catch Pokémon"
+              ],
+              "method": {
+                "type": "timed-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "mantyke__458",
+          "name": "Mantyke",
+          "speciesId": 458,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_458_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "munchlax__446",
+          "name": "Munchlax",
+          "speciesId": 446,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_446_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "new-years-hat-hoothoot__163",
+          "name": "New Years Hat Hoothoot",
+          "speciesId": 163,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.icon.png",
+          "methods": [
+            {
+              "type": "raid",
+              "tier": 1
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Raids > In 1-star Raids",
+              "headings": [
+                "Raids",
+                "In 1-star Raids"
+              ],
+              "method": {
+                "type": "raid",
+                "tier": 1
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "party-top-hat-pikachu__25",
+          "name": "Party Top Hat Pikachu",
+          "speciesId": 25,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.cJAN_2023_NOEVOLVE.icon.png",
+          "methods": [
+            {
+              "type": "raid",
+              "tier": 1
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Raids > In 1-star Raids",
+              "headings": [
+                "Raids",
+                "In 1-star Raids"
+              ],
+              "method": {
+                "type": "raid",
+                "tier": 1
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "pichu__172",
+          "name": "Pichu",
+          "speciesId": 172,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "popplio__728",
+          "name": "Popplio",
+          "speciesId": 728,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+          "methods": [
+            {
+              "type": "timed-research"
+            },
+            {
+              "type": "field-research"
+            },
             {
               "type": "shiny-list"
             }
@@ -7600,11 +8029,43 @@
           "shiny": {
             "eventConfirmed": true,
             "evidence": [
+              "local-shiny-icon",
               "shiny-image",
               "shiny-section"
             ]
           },
           "mentions": [
+            {
+              "kind": "list",
+              "section": "Branching Timed Research > Use Berries to Catch Pokémon",
+              "headings": [
+                "Branching Timed Research",
+                "Use Berries to Catch Pokémon"
+              ],
+              "method": {
+                "type": "timed-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "reward",
+              "section": "Field Research Task Rewards",
+              "headings": [
+                "Field Research Task Rewards"
+              ],
+              "method": {
+                "type": "field-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
             {
               "kind": "list",
               "section": "Shiny",
@@ -7623,36 +8084,254 @@
           ]
         },
         {
-          "key": "skarmory__227",
-          "name": "Skarmory",
-          "speciesId": 227,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_227_00_shiny.png",
+          "key": "ribbon-jigglypuff__39",
+          "name": "Ribbon Jigglypuff",
+          "speciesId": 39,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm39.cJAN_2024.icon.png",
           "methods": [
             {
-              "type": "shiny-list"
+              "type": "raid",
+              "tier": 1
             }
           ],
           "shiny": {
             "eventConfirmed": true,
             "evidence": [
-              "shiny-image",
-              "shiny-section"
+              "local-shiny-icon"
             ]
           },
           "mentions": [
             {
               "kind": "list",
-              "section": "Shiny",
+              "section": "Raids > In 1-star Raids",
               "headings": [
-                "Shiny"
+                "Raids",
+                "In 1-star Raids"
               ],
               "method": {
-                "type": "shiny-list"
+                "type": "raid",
+                "tier": 1
               },
               "shinyConfirmed": true,
               "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": true
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "riolu__447",
+          "name": "Riolu",
+          "speciesId": 447,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_447_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "smoochum__238",
+          "name": "Smoochum",
+          "speciesId": 238,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_238_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "togepi__175",
+          "name": "Togepi",
+          "speciesId": 175,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_175_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "toxel__848",
+          "name": "Toxel",
+          "speciesId": 848,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm848.icon.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "tyrogue__236",
+          "name": "Tyrogue",
+          "speciesId": 236,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "wynaut__360",
+          "name": "Wynaut",
+          "speciesId": 360,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_360_00.png",
+          "methods": [
+            {
+              "type": "egg",
+              "distanceKm": 2
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Eggs",
+              "headings": [
+                "Eggs"
+              ],
+              "method": {
+                "type": "egg",
+                "distanceKm": 2
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
               }
             }
           ]
@@ -7660,23 +8339,150 @@
       ],
       "pokemonLegacy": {
         "roster": [
-          227
+          63,
+          190,
+          298,
+          438,
+          406,
+          433,
+          173,
+          239,
+          122,
+          282,
+          440,
+          174,
+          240,
+          473,
+          458,
+          446,
+          163,
+          25,
+          172,
+          728,
+          39,
+          447,
+          238,
+          175,
+          848,
+          236,
+          360
         ],
         "wild": [],
-        "raid": [],
+        "raid": [
+          163,
+          25,
+          39
+        ],
         "maxBattle": [],
-        "egg": [],
-        "egg2km": [],
+        "egg": [
+          298,
+          438,
+          406,
+          433,
+          173,
+          239,
+          440,
+          174,
+          240,
+          458,
+          446,
+          172,
+          447,
+          238,
+          175,
+          848,
+          236,
+          360
+        ],
+        "egg2km": [
+          298,
+          438,
+          406,
+          433,
+          173,
+          239,
+          440,
+          174,
+          240,
+          458,
+          446,
+          172,
+          447,
+          238,
+          175,
+          848,
+          236,
+          360
+        ],
         "egg5km": [],
         "egg7km": [],
         "egg10km": [],
         "egg12km": [],
-        "research": [],
+        "research": [
+          63,
+          190,
+          122,
+          282,
+          473,
+          728
+        ],
         "shiny": [
-          227
+          63,
+          190,
+          298,
+          438,
+          406,
+          433,
+          173,
+          239,
+          122,
+          282,
+          440,
+          174,
+          240,
+          473,
+          458,
+          446,
+          163,
+          25,
+          172,
+          728,
+          39,
+          447,
+          238,
+          175,
+          848,
+          236,
+          360
         ],
         "shinyDebuts": [
-          227
+          63,
+          190,
+          298,
+          438,
+          406,
+          433,
+          173,
+          239,
+          122,
+          282,
+          440,
+          174,
+          240,
+          473,
+          458,
+          446,
+          163,
+          25,
+          172,
+          728,
+          39,
+          447,
+          238,
+          175,
+          848,
+          236,
+          360
         ]
       },
       "warnings": []
@@ -7685,9 +8491,9 @@
       "id": "lugia-in-5-star-raid-battles-december-2026",
       "name": "Lugia in 5-star Raid Battles",
       "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-      "start": "2026-12-22T22:00:00.000Z",
-      "end": "2026-12-22T22:00:00.000Z",
-      "listedStart": "2026-12-22T22:00:00.000Z",
+      "start": "2026-12-29T14:00:00.000Z",
+      "end": "2026-12-29T14:00:00.000Z",
+      "listedStart": "2026-12-29T14:00:00.000Z",
       "category": "Event",
       "pokemon": [
         {
@@ -7776,9 +8582,9 @@
       "id": "mega-glalie-in-mega-raids-december-2026",
       "name": "Mega Glalie in Mega Raids",
       "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-      "start": "2026-12-22T22:00:00.000Z",
-      "end": "2026-12-22T22:00:00.000Z",
-      "listedStart": "2026-12-22T22:00:00.000Z",
+      "start": "2026-12-29T14:00:00.000Z",
+      "end": "2026-12-29T14:00:00.000Z",
+      "listedStart": "2026-12-29T14:00:00.000Z",
       "category": "Event",
       "pokemon": [
         {
@@ -7899,42 +8705,101 @@
       "warnings": []
     },
     {
-      "id": "raidhour20261223",
-      "name": "Lugia Raid Hour",
-      "url": "https://leekduck.com/events/raidhour20261223/",
-      "start": "2026-12-23T11:00:00.000Z",
-      "end": "2026-12-23T11:00:00.000Z",
-      "listedStart": "2026-12-23T11:00:00.000Z",
+      "id": "mega-falinks-in-mega-raids-december-2026",
+      "name": "Mega Falinks in Mega Raids",
+      "url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
+      "start": "2026-12-29T22:00:00.000Z",
+      "end": "2026-12-29T22:00:00.000Z",
+      "listedStart": "2026-12-29T22:00:00.000Z",
       "category": "Event",
       "pokemon": [
         {
-          "key": "lugia__249",
-          "name": "Lugia",
-          "speciesId": 249,
-          "image": "",
+          "key": "falinks__870",
+          "name": "Falinks",
+          "speciesId": 870,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.s.icon.png",
           "methods": [
             {
-              "type": "raid",
-              "tier": 5
+              "type": "shiny-list"
             }
           ],
           "shiny": {
-            "eventConfirmed": false,
-            "evidence": []
+            "eventConfirmed": true,
+            "evidence": [
+              "shiny-image",
+              "shiny-section"
+            ]
           },
           "mentions": [
             {
-              "kind": "text-fallback",
-              "section": "Event description",
-              "headings": [],
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
               "method": {
-                "type": "raid",
-                "tier": 5
+                "type": "shiny-list"
               },
-              "shinyConfirmed": false,
+              "shinyConfirmed": true,
               "evidence": {
                 "localShinyIcon": false,
+                "shinyImage": true
+              }
+            }
+          ]
+        },
+        {
+          "key": "mega-falinks__870",
+          "name": "Mega Falinks",
+          "speciesId": 870,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png",
+          "methods": [
+            {
+              "type": "raid",
+              "tier": null
+            },
+            {
+              "type": "shiny-list"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon",
+              "shiny-image",
+              "shiny-section"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Raids",
+              "headings": [
+                "Raids"
+              ],
+              "method": {
+                "type": "raid",
+                "tier": null
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
                 "shinyImage": false
+              }
+            },
+            {
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
+              "method": {
+                "type": "shiny-list"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": true
               }
             }
           ]
@@ -7942,12 +8807,253 @@
       ],
       "pokemonLegacy": {
         "roster": [
-          249
+          870
         ],
         "wild": [],
         "raid": [
-          249
+          870
         ],
+        "maxBattle": [],
+        "egg": [],
+        "egg2km": [],
+        "egg5km": [],
+        "egg7km": [],
+        "egg10km": [],
+        "egg12km": [],
+        "research": [],
+        "shiny": [
+          870
+        ],
+        "shinyDebuts": [
+          870
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "id": "tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026",
+      "name": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
+      "url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
+      "start": "2026-12-29T22:00:00.000Z",
+      "end": "2026-12-29T22:00:00.000Z",
+      "listedStart": "2026-12-29T22:00:00.000Z",
+      "category": "Event",
+      "pokemon": [
+        {
+          "key": "landorus-therian__645",
+          "name": "Landorus (Therian)",
+          "speciesId": 645,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12.png",
+          "methods": [
+            {
+              "type": "raid",
+              "tier": null
+            },
+            {
+              "type": "shiny-list"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon",
+              "shiny-image",
+              "shiny-section"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Raids",
+              "headings": [
+                "Raids"
+              ],
+              "method": {
+                "type": "raid",
+                "tier": null
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
+              "method": {
+                "type": "shiny-list"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": true
+              }
+            }
+          ]
+        },
+        {
+          "key": "thundurus-therian__642",
+          "name": "Thundurus (Therian)",
+          "speciesId": 642,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12.png",
+          "methods": [
+            {
+              "type": "raid",
+              "tier": null
+            },
+            {
+              "type": "shiny-list"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon",
+              "shiny-image",
+              "shiny-section"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Raids",
+              "headings": [
+                "Raids"
+              ],
+              "method": {
+                "type": "raid",
+                "tier": null
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
+              "method": {
+                "type": "shiny-list"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": true
+              }
+            }
+          ]
+        },
+        {
+          "key": "tornadus-therian__641",
+          "name": "Tornadus (Therian)",
+          "speciesId": 641,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12.png",
+          "methods": [
+            {
+              "type": "raid",
+              "tier": null
+            },
+            {
+              "type": "shiny-list"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon",
+              "shiny-image",
+              "shiny-section"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Raids",
+              "headings": [
+                "Raids"
+              ],
+              "method": {
+                "type": "raid",
+                "tier": null
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "list",
+              "section": "Shiny",
+              "headings": [
+                "Shiny"
+              ],
+              "method": {
+                "type": "shiny-list"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": true
+              }
+            }
+          ]
+        }
+      ],
+      "pokemonLegacy": {
+        "roster": [
+          645,
+          642,
+          641
+        ],
+        "wild": [],
+        "raid": [
+          645,
+          642,
+          641
+        ],
+        "maxBattle": [],
+        "egg": [],
+        "egg2km": [],
+        "egg5km": [],
+        "egg7km": [],
+        "egg10km": [],
+        "egg12km": [],
+        "research": [],
+        "shiny": [
+          645,
+          642,
+          641
+        ],
+        "shinyDebuts": [
+          645,
+          642,
+          641
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "id": "raidhour20261230",
+      "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+      "url": "https://leekduck.com/events/raidhour20261230/",
+      "start": "2026-12-30T11:00:00.000Z",
+      "end": "2026-12-30T11:00:00.000Z",
+      "listedStart": "2026-12-30T11:00:00.000Z",
+      "category": "Event",
+      "pokemon": [],
+      "pokemonLegacy": {
+        "roster": [],
+        "wild": [],
+        "raid": [],
         "maxBattle": [],
         "egg": [],
         "egg2km": [],
@@ -7959,24 +9065,56 @@
         "shiny": [],
         "shinyDebuts": []
       },
-      "warnings": [
-        "Used text fallback for Lugia Raid Hour; LeekDuck page has no Pokémon card."
-      ]
+      "warnings": []
     },
     {
-      "id": "pokemonspotlighthour2026-12-24",
-      "name": "Delibird Spotlight Hour",
-      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-      "start": "2026-12-24T11:00:00.000Z",
-      "end": "2026-12-24T11:00:00.000Z",
-      "listedStart": "2026-12-24T11:00:00.000Z",
+      "id": "pokemonspotlighthour2026-12-31",
+      "name": "Plusle and Minun Spotlight Hour",
+      "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
+      "start": "2026-12-31T11:00:00.000Z",
+      "end": "2026-12-31T11:00:00.000Z",
+      "listedStart": "2026-12-31T11:00:00.000Z",
       "category": "Event",
       "pokemon": [
         {
-          "key": "delibird__225",
-          "name": "Delibird",
-          "speciesId": 225,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
+          "key": "minun__312",
+          "name": "Minun",
+          "speciesId": 312,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00.png",
+          "methods": [
+            {
+              "type": "wild"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Spawns",
+              "headings": [
+                "Spawns"
+              ],
+              "method": {
+                "type": "wild"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "plusle__311",
+          "name": "Plusle",
+          "speciesId": 311,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png",
           "methods": [
             {
               "type": "wild"
@@ -8009,10 +9147,12 @@
       ],
       "pokemonLegacy": {
         "roster": [
-          225
+          312,
+          311
         ],
         "wild": [
-          225
+          312,
+          311
         ],
         "raid": [],
         "maxBattle": [],
@@ -8024,90 +9164,50 @@
         "egg12km": [],
         "research": [],
         "shiny": [
-          225
+          312,
+          311
         ],
         "shinyDebuts": [
-          225
+          312,
+          311
         ]
       },
       "warnings": []
     },
     {
-      "id": "chingling-hatch-day-2026",
-      "name": "Chingling Hatch Day",
-      "url": "https://leekduck.com/events/chingling-hatch-day-2026/",
-      "start": "2026-12-26T09:00:00.000Z",
-      "end": "2026-12-26T09:00:00.000Z",
-      "listedStart": "2026-12-26T09:00:00.000Z",
+      "id": "duolingo-timed-research-2026",
+      "name": "Pokémon GO and Duolingo Timed Research",
+      "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
+      "start": "2026-12-31T15:59:00.000Z",
+      "end": "2026-12-31T15:59:00.000Z",
+      "listedStart": "2026-12-31T15:59:00.000Z",
       "category": "Event",
       "pokemon": [
         {
-          "key": "chimecho__358",
-          "name": "Chimecho",
-          "speciesId": 358,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_358_00_shiny.png",
+          "key": "chatot__441",
+          "name": "Chatot",
+          "speciesId": 441,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_441_00.png",
           "methods": [
             {
-              "type": "shiny-list"
+              "type": "timed-research"
             }
           ],
           "shiny": {
             "eventConfirmed": true,
             "evidence": [
-              "shiny-image",
-              "shiny-section"
+              "local-shiny-icon"
             ]
           },
           "mentions": [
             {
               "kind": "list",
-              "section": "Shiny",
+              "section": "Duolingo Timed Research",
               "headings": [
-                "Shiny"
+                "Duolingo Timed Research"
               ],
               "method": {
-                "type": "shiny-list"
-              },
-              "shinyConfirmed": true,
-              "evidence": {
-                "localShinyIcon": false,
-                "shinyImage": true
-              }
-            }
-          ]
-        },
-        {
-          "key": "chingling__433",
-          "name": "Chingling",
-          "speciesId": 433,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
-          "methods": [
-            {
-              "type": "egg",
-              "distanceKm": 2
-            },
-            {
-              "type": "shiny-list"
-            }
-          ],
-          "shiny": {
-            "eventConfirmed": true,
-            "evidence": [
-              "local-shiny-icon",
-              "shiny-image",
-              "shiny-section"
-            ]
-          },
-          "mentions": [
-            {
-              "kind": "list",
-              "section": "Featured Pokémon",
-              "headings": [
-                "Featured Pokémon"
-              ],
-              "method": {
-                "type": "egg",
-                "distanceKm": 2
+                "type": "timed-research"
               },
               "shinyConfirmed": true,
               "evidence": {
@@ -8116,18 +9216,165 @@
               }
             },
             {
-              "kind": "list",
-              "section": "Shiny",
+              "kind": "page-reward",
+              "section": "Choose a Path",
               "headings": [
-                "Shiny"
+                "Choose a Path"
               ],
               "method": {
-                "type": "shiny-list"
+                "type": "timed-research"
+              },
+              "shinyConfirmed": false,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "lucario__448",
+          "name": "Lucario",
+          "speciesId": 448,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_448_00.png",
+          "methods": [
+            {
+              "type": "timed-research"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Duolingo Timed Research",
+              "headings": [
+                "Duolingo Timed Research"
+              ],
+              "method": {
+                "type": "timed-research"
               },
               "shinyConfirmed": true,
               "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "page-reward",
+              "section": "Choose a Path",
+              "headings": [
+                "Choose a Path"
+              ],
+              "method": {
+                "type": "timed-research"
+              },
+              "shinyConfirmed": false,
+              "evidence": {
                 "localShinyIcon": false,
-                "shinyImage": true
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "meowth__52",
+          "name": "Meowth",
+          "speciesId": 52,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_00.png",
+          "methods": [
+            {
+              "type": "timed-research"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Duolingo Timed Research",
+              "headings": [
+                "Duolingo Timed Research"
+              ],
+              "method": {
+                "type": "timed-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "page-reward",
+              "section": "Choose a Path",
+              "headings": [
+                "Choose a Path"
+              ],
+              "method": {
+                "type": "timed-research"
+              },
+              "shinyConfirmed": false,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": false
+              }
+            }
+          ]
+        },
+        {
+          "key": "pikachu__25",
+          "name": "Pikachu",
+          "speciesId": 25,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_00.png",
+          "methods": [
+            {
+              "type": "timed-research"
+            }
+          ],
+          "shiny": {
+            "eventConfirmed": true,
+            "evidence": [
+              "local-shiny-icon"
+            ]
+          },
+          "mentions": [
+            {
+              "kind": "list",
+              "section": "Duolingo Timed Research",
+              "headings": [
+                "Duolingo Timed Research"
+              ],
+              "method": {
+                "type": "timed-research"
+              },
+              "shinyConfirmed": true,
+              "evidence": {
+                "localShinyIcon": true,
+                "shinyImage": false
+              }
+            },
+            {
+              "kind": "page-reward",
+              "section": "Choose a Path",
+              "headings": [
+                "Choose a Path"
+              ],
+              "method": {
+                "type": "timed-research"
+              },
+              "shinyConfirmed": false,
+              "evidence": {
+                "localShinyIcon": false,
+                "shinyImage": false
               }
             }
           ]
@@ -8135,31 +9382,64 @@
       ],
       "pokemonLegacy": {
         "roster": [
-          358,
-          433
+          441,
+          448,
+          52,
+          25
         ],
         "wild": [],
         "raid": [],
         "maxBattle": [],
-        "egg": [
-          433
+        "egg": [],
+        "egg2km": [],
+        "egg5km": [],
+        "egg7km": [],
+        "egg10km": [],
+        "egg12km": [],
+        "research": [
+          441,
+          448,
+          52,
+          25
         ],
-        "egg2km": [
-          433
+        "shiny": [
+          441,
+          448,
+          52,
+          25
         ],
+        "shinyDebuts": [
+          441,
+          448,
+          52,
+          25
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "id": "january-communitydayclassic2027",
+      "name": "January Community Day Classic",
+      "url": "https://leekduck.com/events/january-communitydayclassic2027/",
+      "start": "2027-01-02T09:00:00.000Z",
+      "end": "2027-01-02T09:00:00.000Z",
+      "listedStart": "2027-01-02T09:00:00.000Z",
+      "category": "Event",
+      "pokemon": [],
+      "pokemonLegacy": {
+        "roster": [],
+        "wild": [],
+        "raid": [],
+        "maxBattle": [],
+        "egg": [],
+        "egg2km": [],
         "egg5km": [],
         "egg7km": [],
         "egg10km": [],
         "egg12km": [],
         "research": [],
-        "shiny": [
-          358,
-          433
-        ],
-        "shinyDebuts": [
-          358,
-          433
-        ]
+        "shiny": [],
+        "shinyDebuts": []
       },
       "warnings": []
     }
